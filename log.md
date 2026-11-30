@@ -1452,3 +1452,13 @@ But I'd use RGB for you.
 **Fact:** The @ symbol was used in email since 1971.
 
 ---
+
+## 2026-11-30 01:52 — added today's entry
+
+**Quote:** "Talk is cheap. Show me the code." — Linus Torvalds
+
+**Joke:** Debugging: removing the parts of code that don't work. Also known as 'trying to delete the right lines'.
+
+**Fact:** The @ symbol was used in email since 1971.
+
+---
